@@ -76,7 +76,7 @@ header:hover audio {width: 300px;}
 .snow2 {animation: snow2 7s infinite linear;}
 @keyframes snow2 {
     0% {background-position: 0 0;}
-    100% {background-position: 200px 300px;}
+    100% {background-position: 200px 400px;}
 }
 .snow3 {animation: snow3 10s infinite linear;}
 @keyframes snow3 {
